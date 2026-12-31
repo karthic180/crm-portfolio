@@ -96,7 +96,6 @@ Projects demonstrate:
 <p align="left">
   <img src="https://img.shields.io/badge/Requirements_Analysis-16A085?style=flat" />
   <img src="https://img.shields.io/badge/Functional_Design-16A085?style=flat" />
-  <img src="https://shields.io" />
 </p>
 
 Artefacts include:
