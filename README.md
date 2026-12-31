@@ -12,7 +12,6 @@ Enterprise-grade Salesforce Administration, Service Cloud, Contact Centre Integr
   <img src="https://img.shields.io/badge/Case_Management-00A1E0?style=flat" />
   <img src="https://img.shields.io/badge/Service_Console-00A1E0?style=flat" />
   <img src="https://img.shields.io/badge/Omni--Channel-00A1E0?style=flat" />
-  <img src="https://shields.io" />
   <img src="https://img.shields.io/badge/Knowledge-00A1E0?style=flat" />
 </p>
 
@@ -29,16 +28,13 @@ Enterprise-grade Salesforce Administration, Service Cloud, Contact Centre Integr
 <p align="left">
   <img src="https://img.shields.io/badge/Salesforce_Flow-00A1E0?style=flat&logo=salesforce&logoColor=white" />
   <img src="https://img.shields.io/badge/CRM_Administration-00A1E0?style=flat&logo=salesforce&logoColor=white" />
-  <img src="https://shields.io" />
   <img src="https://img.shields.io/badge/SOQL-00A1E0?style=flat" />
-  <img src="https://shields.io" />
 </p>
 
 **Business Analysis & Delivery**
 <p align="left">
   <img src="https://img.shields.io/badge/Requirements_Analysis-16A085?style=flat" />
   <img src="https://img.shields.io/badge/Functional_Design-16A085?style=flat" />
-  <img src="https://shields.io" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white" />
   <img src="https://img.shields.io/badge/Confluence-0052CC?style=flat&logo=confluence&logoColor=white" />
 </p>
@@ -51,7 +47,6 @@ Enterprise-grade Salesforce Administration, Service Cloud, Contact Centre Integr
 <p align="left">
   <img src="https://img.shields.io/badge/Salesforce_Service_Cloud-00A1E0?style=flat&logo=salesforce&logoColor=white" />
   <img src="https://img.shields.io/badge/Omni--Channel-00A1E0?style=flat" />
-  <img src="https://shields.io" />
 </p>
 
 Projects include:
@@ -84,7 +79,6 @@ Projects include:
 ### **Declarative Automation & CRM Security**
 <p align="left">
   <img src="https://img.shields.io/badge/Salesforce_Flow-00A1E0?style=flat&logo=salesforce&logoColor=white" />
-  <img src="https://shields.io" />
   <img src="https://img.shields.io/badge/SOQL-00A1E0?style=flat" />
 </p>
 
